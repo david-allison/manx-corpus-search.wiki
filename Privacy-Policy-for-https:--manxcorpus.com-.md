@@ -1,5 +1,3 @@
-# Privacy Policy for https://manxcorpus.com/ (2022-12-03)
-
 This Privacy Policy applies only to our online activities and is valid for visitors to our website with regards to the information that they shared and/or collect in Manx Corpus. This policy is not applicable to any information collected offline or via channels other than this website.
 
 ## Consent
@@ -62,3 +60,5 @@ If you make a request, we have one month to respond to you. If you would like to
 
 ## Children's Information
 Manx Corpus does not knowingly collect any Personal Identifiable Information from children under the age of 13. If you think that your child provided this kind of information on our website, we strongly encourage you to contact us immediately and we will do our best efforts to promptly remove such information from our records.
+
+[Agreement History](https://github.com/david-allison/manx-corpus-search/wiki/Privacy-Policy/_history)
