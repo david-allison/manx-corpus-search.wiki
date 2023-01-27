@@ -28,6 +28,7 @@ Data processing agreements/privacy policies are linked below
 * Our server is hosted by [Digital Ocean](https://www.digitalocean.com/legal/data-processing-agreement).
 * Our mailing list is hosted by [Mailjet](https://www.mailjet.com/legal/dpa/).
 * Our Google Group is hosted by [Google](https://policies.google.com/).
+* Our Name Server/caching is provided by [Cloudflare](https://www.cloudflare.com/en-gb/privacypolicy/)
 * Our anonymous analytics are processed by [Segment](https://segment.build/legal). No personally identifiable analytics are stored.
 
 ## CCPA Privacy Rights (Do Not Sell My Personal Information)
