@@ -4,7 +4,7 @@ This Privacy Policy applies only to our online activities and is valid for visit
 By using our website, you hereby consent to our Privacy Policy and agree to its terms.
 
 ## Personally Identifiable Information
-Our server does not store personally identifiable information. We do not store cookies on your device. All logging (aside from error logging) has been disabled on our server. 
+Our server does not store personally identifiable information. We only store functional cookies on your device (saving your selected language). All logging (aside from error logging) has been disabled on our server. 
 
 ## Information we collect & how we use this information
 
